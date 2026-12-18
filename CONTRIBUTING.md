@@ -13,7 +13,7 @@ Task 05 authorizes foundation documentation only. Application development, depen
 - Label synthetic/sample products; retain source URLs and retrieval timestamps. State when price, availability or specifications cannot be verified.
 - Address all seven mandatory pillars in major reviews, demos and the portfolio: real user problem, before vs. after, AI workflow, evaluation, failure modes, guardrails and fallbacks, business impact.
 - Define baselines and metric numerators, denominators, datasets and pass thresholds before reporting improvements or accuracy.
-- Keep India/laptops/target users, human approval and the four-week capacity constraint visible in prioritization. Validate proposed technology before adopting it.
+- Keep India, laptops and smartphones, target users, human approval and the four-week/60–80 hour capacity constraint visible in prioritization. Validate proposed technology before adopting it.
 
 ## Collaboration and version control
 
