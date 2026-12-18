@@ -1,0 +1,107 @@
+# Python environments, bytecode, tooling and packaging
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.python-version.local
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# Node.js dependencies and framework caches
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+.pnp.*
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+*.tsbuildinfo
+
+# Local environment configuration; retain safe examples
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+
+# Credentials and private local configuration
+.aws/
+.ssh/
+.secrets/
+secrets/
+credentials/
+credentials.json
+credentials.*.json
+service-account*.json
+service_account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+.npmrc
+.pypirc
+.netrc
+
+# Builds, reports, logs and caches
+build/
+dist/
+out/
+coverage/
+.cache/
+.parcel-cache/
+.vercel/
+.supabase/
+playwright-report/
+test-results/
+*.log
+logs/
+tmp/
+temp/
+
+# Private datasets and local database artifacts
+data/*
+!data/README.md
+!data/sample/
+data/sample/*
+!data/sample/README.md
+data/sample/private/
+data/sample/raw/
+private-data/
+datasets/private/
+private-api-responses/
+backups/
+dumps/
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.dump
+
+# Editor and OS state
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep dependency locks, migrations and reviewed sample data versioned.
+# Explicitly allow reviewed sample files here before adding them.
